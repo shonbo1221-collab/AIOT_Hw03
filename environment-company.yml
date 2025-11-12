@@ -1,0 +1,16 @@
+name: Company
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pip
+  - pip:
+    - pandas>=1.1
+    - numpy
+    - scikit-learn
+    - joblib
+    - streamlit
+    - pytest
+    - black
+    - isort
+    - ruff
